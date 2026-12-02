@@ -1,0 +1,25 @@
+name: Feature Request
+description: Request a CDISC domain catalog addition, FDA TCG validation rule, Dataset-JSON enhancement, or export format
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Enhancement Area
+      options:
+        - SDTM / ADaM / SEND Domain Catalog
+        - FDA / PMDA Technical Conformance Guide Rule
+        - Define-XML v2.0 / v2.1 Overlay & Origin Metadata
+        - Dataset-JSON v1.1 / SAS V8 XPT Codec
+        - Semantic USUBJID Diff & HIPAA Date-Shift Scrubber
+        - Exporter (CSV, SQL DDL, Python pandas, R haven)
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Workflow Problem & Desired Capability
+      placeholder: Describe the clinical data inspection, validation, or conversion workflow you want automated offline...
+    validations:
+      required: true

@@ -1,0 +1,47 @@
+name: Bug Report
+description: Report a SAS XPT binary decoding, Dataset-JSON v1.1, Define-XML v2.0/v2.1, FDA TCG validator, or HIPAA scrubber issue
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **HIPAA PHI & Blinded Study Safety Warning:** **NEVER** paste or attach live clinical trial `.xpt`, `Dataset-JSON`, `define.xml`, real `USUBJID`s, patient dates of birth, or blinded treatment assignments into public GitHub issues. Use a minimal synthetic 2-row dataset or run `Alt+Shift+R` (**Scrub Clinical PHI & Date-Shift Test Fixture**) first.
+  - type: dropdown
+    id: ide
+    attributes:
+      label: JetBrains IDE
+      options:
+        - PyCharm
+        - DataGrip
+        - IntelliJ IDEA (Unified / Community / Ultimate)
+        - Rider
+        - GoLand
+        - WebStorm
+        - CLion
+        - RustRover
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: IDE Version & XptPrism Version
+      placeholder: "e.g., PyCharm 2025.3.1 • XptPrism v1.0.0"
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Steps to Reproduce & Minimal Synthetic Sample (Dataset-JSON / Define-XML / XPT Header)
+      placeholder: |
+        Dataset domain: DM (SAS V5 XPORT)
+        Variable: AGE (Num 8, format BEST12.)
+        Observed vs expected value...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs. Actual Behavior
+    validations:
+      required: true

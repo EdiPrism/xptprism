@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: XptPrism Clinical CDISC Documentation & Reference Guides
+    url: https://ediprism.github.io/xpt/
+    about: Browse 100% offline SAS XPT, Dataset-JSON v1.1, Define-XML & FDA TCG documentation
+  - name: Air-Gap Security & HIPAA Privacy Policy
+    url: https://ediprism.github.io/privacy.html
+    about: Review our strict zero-egress, zero-telemetry architecture guarantee
