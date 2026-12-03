@@ -1,9 +1,9 @@
 # XptPrism CDISC XPT Viewer — Offline SAS XPORT (`.xpt`), Dataset-JSON v1.1 & Define-XML Workbench for JetBrains IDEs
 
-[![JetBrains Marketplace](https://img.shields.io/badge/JetBrains_Marketplace-EdiPrism_Suite-10B981)](https://plugins.jetbrains.com/vendor/EdiPrism)
+[![JetBrains Marketplace](https://img.shields.io/jetbrains/plugin/v/36702-xptprism-cdisc-xpt-viewer?label=JetBrains_Marketplace_%2336702&color=10B981)](https://plugins.jetbrains.com/plugin/36702-xptprism-cdisc-xpt-viewer)
 [![Portal](https://img.shields.io/badge/Docs_%26_Reference-ediprism.github.io%2Fxpt%2F-0284c7)](https://ediprism.github.io/xpt/)
 [![Execution](https://img.shields.io/badge/Execution-100%25_Offline_%26_Air--Gapped-10B981)](https://ediprism.github.io/privacy.html)
-[![Platform](https://img.shields.io/badge/JetBrains_IDEs-2025.1%2B_(PyCharm_%2F_DataGrip_%2F_IDEA_%2F_Rider)-087CFA)](https://plugins.jetbrains.com/vendor/EdiPrism)
+[![Platform](https://img.shields.io/badge/JetBrains_IDEs-2025.1%2B_(PyCharm_%2F_DataGrip_%2F_IDEA_%2F_Rider)-087CFA)](https://plugins.jetbrains.com/plugin/36702-xptprism-cdisc-xpt-viewer)
 
 **Deterministic, 100% offline / air-gapped clinical trial data inspector for `SAS V5/V8 XPORT` (`.xpt`, `.xport`), `CDISC Dataset-JSON v1.1` (`.json`), and `Define-XML v2.0 / v2.1` (`.xml`) featuring native exact `IBM 360` hex-float & SAS special-missing (`.`, `._`, `.A–.Z`) decoding, `Define-XML` CodeList overlays, offline FDA Study Data Technical Conformance Guide (`TCG`) validation, `USUBJID`-keyed semantic `Ctrl+D` diff, deterministic `HmacSHA256` HIPAA/PHI + interval-preserving date-shift scrubbing, and 1-click `.xpt <-> Dataset-JSON v1.1` / CSV / SQL DDL / Python `pandas` export across all JetBrains IDEs** (`PyCharm`, `DataGrip`, `IntelliJ IDEA`, `Rider`, `GoLand`, `WebStorm`, `CLion`, `RustRover`).
 
@@ -18,7 +18,7 @@ Built for biostatisticians, statistical programmers (`SAS` / `R` / `Python`), cl
 
 ## Installation
 
-- **JetBrains Marketplace:** **[Browse EdiPrism Suite on JetBrains Marketplace ->](https://plugins.jetbrains.com/vendor/EdiPrism)**
+- **JetBrains Marketplace (`#36702`):** **[Install `XptPrism CDISC XPT Viewer` from JetBrains Marketplace ->](https://plugins.jetbrains.com/plugin/36702-xptprism-cdisc-xpt-viewer)**
 - **Inside Any JetBrains IDE (`2025.1+`):** Open **Settings / Preferences** (`Ctrl+Alt+S` / `Cmd+,`) -> **Plugins** -> **Marketplace** -> search **`XptPrism CDISC XPT Viewer`** -> click **Install** (dynamic plugin — zero IDE restart required).
 
 ---
